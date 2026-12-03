@@ -1,0 +1,27 @@
+# Private data and bulky artefacts never go into git (see AGENTS.md)
+spikes/**/data/
+spikes/**/results/raw/
+spikes/**/models/
+*.caf
+*.wav
+*.flac
+*.m4a
+*.gguf
+*.safetensors
+*.onnx
+*.mlpackage/
+*.mlmodelc/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Swift / Xcode
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# macOS
+.DS_Store
